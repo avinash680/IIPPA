@@ -25,16 +25,8 @@ const Payment = () => {
       title: "UPI",
       icon: <Smartphone size={24} />,
     },
-    {
-      id: "bank",
-      title: "Net Banking",
-      icon: <Landmark size={24} />,
-    },
-    {
-      id: "wallet",
-      title: "Wallet",
-      icon: <Wallet size={24} />,
-    },
+    
+  
   ];
 
   return (
