@@ -49,7 +49,7 @@ const Navbar = () => {
           {/* Logo */}
           <NavLink to="/" className="flex items-center gap-3">
             <img
-              src="/src/assets/media/IIPPS.png"
+              src="src\assets\media\IIPPS.png"
               alt="Logo"
               className="w-14 h-14 object-contain"
             />
