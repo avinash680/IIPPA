@@ -134,8 +134,8 @@ const KeyAreas = () => {
     <section className="bg-white py-16">
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}
-        <div className="text-center mb-12 opacity-0 animate-[fadeInUp_0.6s_ease-out_forwards]">
-          <h2 className="text-4xl font-bold text-[#0B2D5B]">
+          <div className="text-center mb-12 opacity-0 animate-[fadeInUp_0.6s_ease-out_forwards]">
+          <h2 className="text-4xl font-bold text-gippa-navy">
             Key Areas of Work
           </h2>
           <div className="w-20 h-1 bg-blue-600 mx-auto mt-3 rounded-full"></div>
@@ -157,32 +157,32 @@ const KeyAreas = () => {
                     ? "border-r border-gray-200"
                     : ""
                 } ${
-                  isActive
-                    ? "bg-[#0B2D5B] shadow-lg z-10 scale-[1.02]"
-                    : "bg-white hover:bg-blue-50 hover:-translate-y-1 hover:shadow-md hover:z-10"
+                    isActive
+                      ? "bg-gippa-navy shadow-lg z-10 scale-[1.02]"
+                      : "bg-white hover:bg-blue-50 hover:-translate-y-1 hover:shadow-md hover:z-10"
                 }`}
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 {/* Top accent bar that grows in on hover/active */}
                 <span
-                  className={`absolute top-0 left-0 h-1 bg-[#F2B544] transition-all duration-300 ${
+                  className={`absolute top-0 left-0 h-1 bg-accent transition-all duration-300 ${
                     isActive ? "w-full" : "w-0 group-hover:w-full"
                   }`}
                 ></span>
 
-                <div
-                  className={`flex justify-center mb-4 transition-all duration-300 ${
-                    isActive
-                      ? "text-[#F2B544] scale-110"
-                      : "text-[#0B2D5B] group-hover:scale-110 group-hover:-translate-y-0.5"
-                  }`}
-                >
+                  <div
+                    className={`flex justify-center mb-4 transition-all duration-300 ${
+                      isActive
+                        ? "text-accent scale-110"
+                        : "text-gippa-navy group-hover:scale-110 group-hover:-translate-y-0.5"
+                    }`}
+                  >
                   {item.icon}
                 </div>
 
                 <h3
                   className={`text-sm font-bold uppercase leading-5 mb-3 transition-colors duration-300 ${
-                    isActive ? "text-white" : "text-[#0B2D5B]"
+                    isActive ? "text-white" : "text-gippa-navy"
                   }`}
                 >
                   {item.title}
@@ -200,8 +200,8 @@ const KeyAreas = () => {
                 <div
                   className={`mt-4 flex items-center justify-center gap-1 text-xs font-semibold transition-all duration-300 ${
                     isActive
-                      ? "text-[#F2B544] opacity-100"
-                      : "text-[#0B2D5B] opacity-0 group-hover:opacity-100"
+                      ? "text-accent opacity-100"
+                      : "text-gippa-navy opacity-0 group-hover:opacity-100"
                   }`}
                 >
                   <span>{isActive ? "Selected" : "Learn more"}</span>

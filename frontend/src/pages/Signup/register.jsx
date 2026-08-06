@@ -89,12 +89,12 @@ const primaryButtonSx = {
   fontWeight: 700,
   fontSize: "0.95rem",
   py: 1.3,
-  backgroundColor: "#0F4C4C",
+  backgroundColor: "#0f2d5c",
   boxShadow: "none",
   transition: "transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease",
   "&:hover": {
-    backgroundColor: "#0C3D3D",
-    boxShadow: "0 10px 24px -8px rgba(15,76,76,0.55)",
+    backgroundColor: "#0b2548",
+    boxShadow: "0 10px 24px -8px rgba(15,45,92,0.55)",
     transform: "translateY(-1px)",
   },
   "&:disabled": {
@@ -325,7 +325,7 @@ export default function Register() {
               sx={{
                 fontFamily: "'Fraunces', serif",
                 fontSize: "2rem",
-                color: "#0F4C4C",
+                color: "#0f2d5c",
                 mb: 0.5,
               }}
             >
@@ -427,7 +427,7 @@ export default function Register() {
 
               <Typography sx={{ textAlign: "center", fontSize: "0.9rem", color: "#5C7C76" }}>
                 Already have an account?{" "}
-                <Link component={NavLink} to="/login" underline="hover" sx={{ color: "#0F4C4C", fontWeight: 700 }}>
+                <Link component={NavLink} to="/login" underline="hover" sx={{ color: "#d4a02d", fontWeight: 700 }}>
                   Log in
                 </Link>
               </Typography>

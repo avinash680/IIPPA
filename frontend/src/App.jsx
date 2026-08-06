@@ -15,7 +15,13 @@ import Login from './pages/Signup/login'
 import ProtectedRoute from "./routes/ProtectRoute";
 import Member from "./pages/BecomMember/member"
 import MemberSummery from "./pages/BecomMember/memberSummery";
+
+
+
+
+
 function App() {
+  
   return (
     <>
       <Navbar />
@@ -25,8 +31,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
           <Route path="/about" element={<About />} />
-           <Route path="/membership" element={ <ProtectedRoute> <Membership /> </ProtectedRoute> 
-           }
+           <Route path="/membership" element={ <ProtectedRoute> <Membership /> </ProtectedRoute> }
 />           <Route path="/news-events" element={<News_Events />} />
              <Route path="/programs" element={<Programs />} />
              <Route path="/payment" element={<ProtectedRoute> <Payment /> </ProtectedRoute>} />
@@ -35,9 +40,9 @@ function App() {
               <Route path="/membersummary " element={<MemberSummery/>} />
                 <Route path="/member" element={<Member/>} />
                <Route path="/register" element={<Register/>} />
+              
                <Route path='/login' element={<Login/>} />
-               
-
+        
         </Routes> 
       </main>
       <Footer />
